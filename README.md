@@ -2,7 +2,7 @@
 
 **Mini-jeu de poker roguelite fantasy pour Foundry VTT.** Construisez des combinaisons, exploitez vos Atouts, multipliez votre score et accumulez des pièces d'or. Projet en développement actif.
 
-[![Release](https://img.shields.io/github/v/release/Saurusius/dragons-ante?display_name=tag&style=flat-square)](https://github.com/Saurusius/dragons-ante/releases/latest) ![Foundry VTT](https://img.shields.io/badge/Foundry%20VTT-14-7b2d2d?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-ES%20modules-333333?style=flat-square&logo=javascript) ![CSS](https://img.shields.io/badge/CSS-UI-333333?style=flat-square&logo=css3)
+[![Release](https://img.shields.io/github/v/release/Saurusius/dragons-ante?display_name=tag&style=flat-square)](https://github.com/Saurusius/dragons-ante/releases/latest) ![Foundry VTT](https://img.shields.io/badge/Foundry%20VTT-14-7b2d2d?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-ES%20modules-333333?style=flat-square&logo=javascript) ![CSS](https://img.shields.io/badge/CSS-UI-333333?style=flat-square&logo=css3) ![Licence MIT](https://img.shields.io/badge/Licence-MIT-2f855a?style=flat-square)
 
 ## Installation et mises à jour
 
@@ -85,7 +85,9 @@ Utilisez une version récente de Node.js pour exécuter les tests locaux.
 - [Journal des modifications](CHANGELOG.md)
 - [Releases publiées](https://github.com/Saurusius/dragons-ante/releases)
 
-## Crédits
+## Licence et crédits
+
+Le code et les contenus originaux dont Saurusius détient les droits sont distribués sous [licence MIT](LICENSE). Cette licence ne s'étend pas aux marques, univers, œuvres ni autres contenus de tiers, qui restent soumis à leurs conditions de réutilisation respectives.
 
 Dragon's Ante est un projet communautaire non officiel conçu pour Foundry Virtual Tabletop.
 
