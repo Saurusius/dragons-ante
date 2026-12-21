@@ -1,14 +1,29 @@
 # 🐉 Dragon's Ante
 
-**Dragon's Ante** est un mini-jeu de cartes pour **Foundry Virtual Tabletop**, inspiré des mécaniques de score, de combos et de progression roguelite de *Balatro*, avec une identité visuelle et des références adaptées à l'univers de **Pathfinder**.
+**Mini-jeu de poker roguelite fantasy pour Foundry VTT.** Construisez des combinaisons, exploitez vos Atouts, multipliez votre score et accumulez des pièces d'or. Projet en développement actif.
 
-Le principe : construire les meilleures combinaisons possibles, exploiter ses **Atouts**, faire grimper son score et accumuler des **pièces d'or** au fil des parties.
+[![Release](https://img.shields.io/github/v/release/Saurusius/dragons-ante?display_name=tag&style=flat-square)](https://github.com/Saurusius/dragons-ante/releases/latest) ![Foundry VTT](https://img.shields.io/badge/Foundry%20VTT-14-7b2d2d?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-ES%20modules-333333?style=flat-square&logo=javascript) ![CSS](https://img.shields.io/badge/CSS-UI-333333?style=flat-square&logo=css3)
 
-> Projet en développement actif — version de développement actuelle : **v0.6.0**.
+## Installation et mises à jour
 
----
+### Depuis Foundry VTT (recommandé)
 
-## ✨ Fonctionnalités
+1. Dans **Configuration et installation**, ouvrez **Modules complémentaires → Installer un module**.
+2. Collez l'URL du manifeste :
+
+```text
+https://github.com/Saurusius/dragons-ante/releases/latest/download/module.json
+```
+
+3. Installez le module, puis activez **Dragon's Ante** dans votre monde.
+
+Ce manifeste permet à Foundry de détecter les mises à jour des versions publiées.
+
+### Installation manuelle
+
+Téléchargez `dragons-ante-vX.Y.Z.zip` depuis la [dernière release](https://github.com/Saurusius/dragons-ante/releases/latest). Extrayez son contenu dans `FoundryVTT/Data/modules/dragons-ante/`, avec `module.json` directement dans ce dossier. Relancez Foundry et activez le module.
+
+## Fonctionnalités
 
 - Interface de jeu plein écran repensée autour d’un cockpit de score très lisible
 - Système de mains, combinaisons et multiplicateurs de score
@@ -25,41 +40,7 @@ Le principe : construire les meilleures combinaisons possibles, exploiter ses **
 
 Dragon's Ante est encore en évolution : de nouveaux Atouts, mécaniques et raffinements d'interface viendront enrichir le module au fil des versions.
 
----
-
-## 📦 Installation
-
-### Méthode recommandée — depuis Foundry VTT
-
-Dans **Add-on Modules → Install Module**, utilisez l'URL du manifeste :
-
-```text
-https://github.com/Saurusius/dragons-ante/releases/latest/download/module.json
-```
-
-Foundry utilisera automatiquement le ZIP correspondant à la dernière version stable publiée et pourra ensuite détecter les futures mises à jour du module.
-
-### Installation manuelle
-
-La dernière release est toujours disponible ici :
-
-```text
-https://github.com/Saurusius/dragons-ante/releases/latest
-```
-
-1. Téléchargez l'archive `dragons-ante-vX.Y.Z.zip`.
-2. Extrayez le dossier `dragons-ante` dans :
-
-```text
-FoundryVTT/Data/modules/
-```
-
-3. Redémarrez Foundry VTT.
-4. Activez **Dragon's Ante** dans les modules de votre monde.
-
----
-
-## 🎮 Utilisation
+## Utilisation
 
 Une fois le module activé, Dragon's Ante ajoute son interface de jeu directement dans Foundry VTT.
 
@@ -67,52 +48,44 @@ L'objectif est simple : exploiter les cartes distribuées, construire des combin
 
 Certaines mécaniques, valeurs et interfaces peuvent encore évoluer pendant la phase de développement.
 
----
+## Version actuelle — 0.6.1
 
-## 🌿 Branches du dépôt
+- Lisibilité des choix de boosters : titres, catégories et descriptions ne doivent plus se chevaucher.
+- Typographie fonctionnelle harmonisée et police fantasy réservée aux grands titres.
 
-Le projet utilise une organisation volontairement simple :
+## Compatibilité et technologies
 
-| Branche | Rôle |
+| Élément | Information |
 | --- | --- |
-| `dev` | Développement courant et versions en cours de test |
-| `master` | Version stable destinée aux releases publiques |
+| Version publiée | `0.6.1` |
+| Foundry VTT minimum | 14 |
+| Version vérifiée (manifeste) | 14 |
+| Langues déclarées | Français, English |
+| Technologies | JavaScript (ES modules), CSS, JSON, API Foundry VTT |
+| Identifiant du module | `dragons-ante` |
 
-Les changements sont développés et validés sur `dev`, puis promus vers `master` avant publication.
-
----
-
-## 🚀 Publication des versions
-
-Le dépôt utilise GitHub Actions pour automatiser la validation et la publication :
-
-- **Dev checks** : vérifie automatiquement le manifeste, la syntaxe JavaScript et les tests de stabilisation sur `dev`.
-- **Promote dev to master** : promeut manuellement une version validée de `dev` vers `master`.
-- **Publish Release** : construit l'archive Foundry et publie la release GitHub à partir de `master`.
-
-Le numéro de version publié est lu directement depuis `module.json`.
-
----
-
-## 🛠️ Développement
-
-Le code du module est maintenu ici :
-
-```text
-https://github.com/Saurusius/dragons-ante
-```
-
-Pour contribuer ou tester une version en développement :
+## Développement et contribution
 
 ```bash
 git clone https://github.com/Saurusius/dragons-ante.git
 cd dragons-ante
-git checkout dev
+git switch dev
+npm test
 ```
 
----
+`dev` est la branche de développement ; `master` est réservée aux versions stables. Proposez vos contributions via une pull request vers `dev`. Les workflows GitHub Actions contrôlent le manifeste et la syntaxe du module, ainsi que les tests lorsqu'ils existent. La promotion d'une version et sa publication restent des opérations distinctes.
 
-## 🐲 À propos
+[Signaler un problème ou proposer une amélioration](https://github.com/Saurusius/dragons-ante/issues).
+
+Utilisez une version récente de Node.js pour exécuter les tests locaux.
+
+## Documentation
+
+- [Structure du module](STRUCTURE.md)
+- [Journal des modifications](CHANGELOG.md)
+- [Releases publiées](https://github.com/Saurusius/dragons-ante/releases)
+
+## Crédits
 
 Dragon's Ante est un projet communautaire non officiel conçu pour Foundry Virtual Tabletop.
 
@@ -120,9 +93,3 @@ Les références à **Pathfinder** et à son univers appartiennent à leurs ayan
 **Foundry Virtual Tabletop** est une marque de Foundry Gaming LLC.
 
 Ce projet n'est ni affilié ni officiellement approuvé par Paizo Inc. ou Foundry Gaming LLC.
-
----
-
-## 📜 Changelog
-
-L'historique détaillé des modifications est disponible dans [CHANGELOG.md](./CHANGELOG.md).
